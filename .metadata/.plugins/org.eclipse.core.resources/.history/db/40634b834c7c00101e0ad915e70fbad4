@@ -1,0 +1,10 @@
+
+public class Conditionals {
+	boolean KnowsJava = false;
+	
+	public static void main(String args[])
+	{
+		if(KnowsJava) System.out.println("Good");
+		else System.out.println("study!");
+	}
+}

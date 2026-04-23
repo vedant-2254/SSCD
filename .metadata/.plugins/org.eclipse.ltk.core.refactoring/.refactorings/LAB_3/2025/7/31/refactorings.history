@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;LAB_3.LAB_3.java&apos; to &apos;Pass1.java&apos;&#x0D;&#x0A;- Original project: &apos;LAB_3&apos;&#x0D;&#x0A;- Original element: &apos;LAB_3.LAB_3.java&apos;&#x0D;&#x0A;- Renamed element: &apos;LAB_3.Pass1.java&apos;" description="Rename compilation unit &apos;LAB_3.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;LAB_3{LAB_3.java" name="Pass1.java" references="false" stamp="1753681124148" version="1.0"/>
+</session>
